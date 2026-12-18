@@ -162,10 +162,6 @@ Developed a structured Assembly application featuring reusable libraries, lookup
 ## 📈 Contribution Activity and Snake
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Nico-RF&theme=react-dark&bg_color=0D1117&hide_border=true&color=9D4EDD&line=7B2CBF&point=FFFFFF" width="100%" alt="Contribution Graph" />
-</div>
-
-<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Nico-RF/Nico-RF/output/github-contribution-grid-snake-dark.svg">
